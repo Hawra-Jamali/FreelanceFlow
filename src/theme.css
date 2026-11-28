@@ -1,0 +1,75 @@
+/* Light theme only, high contrast */
+:root{
+  --bg:#f6f7f2; --panel:#ffffff; --ink:#111318; --ink2:#454c5a; --line:#d9dccf;
+  --lime:#c6f24e; --lime-d:#b3e033; --dark:#111318;
+  --p0:#dcd3fb; --p1:#fcdcb4; --p2:#c9ecd9; --p3:#f9cddb; --p4:#cbe0f9;
+  --good:#1f7a48; --warn:#a85d00; --bad:#b3261e;
+  --sh:0 1px 2px rgba(17,19,24,.06),0 8px 24px rgba(17,19,24,.07);
+}
+body{font-family:'Times New Roman',Times,serif;font-size:15px;color:var(--ink)}
+button,input,select,textarea{font-family:'Times New Roman',Times,serif;font-size:15px}
+h1,h2,h3,h4,.brand,.stat b{font-family:'Times New Roman',Times,serif;font-weight:700}
+
+/* light sidebar */
+.sidebar{background:#ffffff;color:var(--ink);border-right:1px solid var(--line)}
+.brand{font-size:20px;letter-spacing:-.5px;color:var(--ink)}
+.brand i{background:var(--ink);color:var(--lime);font-family:'Times New Roman',Times,serif}
+.nav{color:var(--ink2)}
+.nav:hover{background:var(--bg);color:var(--ink)}
+.nav.on{background:var(--lime);color:var(--ink)}
+.side-card{background:var(--bg);color:var(--ink2);border:1px solid var(--line)}
+.side-card b{color:var(--ink)}
+
+/* readable cards and text */
+.pcard{color:var(--ink)}
+.pcard .meta{opacity:1;color:#2f3540}
+.badge{background:#ffffff;color:var(--ink);border:1px solid rgba(17,19,24,.12)}
+.badge.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.badge.warn{background:#fff1d6;color:var(--warn)}
+.badge.good{background:#dcf3e6;color:var(--good)}
+.bar{background:rgba(17,19,24,.14)}
+.bar>div{background:var(--ink)}
+.tab.on{background:var(--ink);color:#fff}
+.chart .bar-v{background:#d5d9c8}
+.chart .bar-v.hot{background:var(--lime-d)}
+.hint,.stat small,.empty,.field label,.ag small,.item small,.st small{color:var(--ink2)}
+.field input,.field select,.field textarea{background:#fff;border:1px solid #b9bfae}
+.btn-ghost{border:1px solid #b9bfae}
+.btn-dark{background:var(--ink);color:#fff}
+
+/* ===== Dark mode ===== */
+[data-theme="dark"]{
+  --bg:#0e1014; --panel:#171a20; --ink:#f4f5f7; --ink2:#b4bbc8; --line:#2c313b;
+  --lime:#c6f24e; --lime-d:#d6ff63; --dark:#f4f5f7;
+  --p0:#3a3470; --p1:#6b4a22; --p2:#1f5237; --p3:#6b2a40; --p4:#25456e;
+  --good:#6fe0a0; --warn:#ffc266; --bad:#ff8a80;
+  --sh:0 1px 2px rgba(0,0,0,.5);
+}
+[data-theme="dark"] .sidebar{background:#12151a;border-right:1px solid var(--line)}
+[data-theme="dark"] .brand i{background:var(--lime);color:#111318}
+[data-theme="dark"] .nav.on{background:var(--lime);color:#111318}
+[data-theme="dark"] .pcard,[data-theme="dark"] .pcard .meta{color:#f4f5f7}
+[data-theme="dark"] .badge{background:rgba(255,255,255,.14);color:#f4f5f7;border-color:rgba(255,255,255,.25)}
+[data-theme="dark"] .badge.dark{background:var(--lime);color:#111318;border-color:var(--lime)}
+[data-theme="dark"] .badge.warn{background:#4a3410;color:var(--warn)}
+[data-theme="dark"] .badge.good{background:#16402b;color:var(--good)}
+[data-theme="dark"] .bar{background:rgba(255,255,255,.2)}
+[data-theme="dark"] .bar>div{background:var(--lime)}
+[data-theme="dark"] .tab.on{background:var(--lime);color:#111318}
+[data-theme="dark"] .chart .bar-v{background:#323844}
+[data-theme="dark"] .chart .bar-v.hot{background:var(--lime)}
+[data-theme="dark"] .field input,[data-theme="dark"] .field select,[data-theme="dark"] .field textarea{background:#0e1014;border:1px solid #444b58;color:#f4f5f7}
+[data-theme="dark"] .btn-ghost{border:1px solid #444b58}
+[data-theme="dark"] .btn-dark{background:var(--lime);color:#111318}
+[data-theme="dark"] .btn-danger{background:#4a1f1c;color:var(--bad)}
+[data-theme="dark"] .lock{background:#4a3410;color:var(--warn)}
+[data-theme="dark"] .mcard.on{border-color:var(--lime);box-shadow:0 0 0 3px rgba(198,242,78,.35)}
+[data-theme="dark"] .st.now{border-color:var(--lime);box-shadow:0 0 0 3px rgba(198,242,78,.3)}
+[data-theme="dark"] .cal .ev{color:#f4f5f7}
+[data-theme="dark"] .cal .h.today,[data-theme="dark"] .day.on{background:var(--lime);color:#111318}
+[data-theme="dark"] .toast{background:var(--lime);color:#111318}
+[data-theme="dark"] .toast.err{background:var(--bad);color:#111318}
+[data-theme="dark"] .overlay{background:rgba(0,0,0,.7)}
+
+.theme-btn{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:14px;font-weight:700;color:var(--ink2);width:100%;text-align:left}
+.theme-btn:hover{background:var(--bg);color:var(--ink)}
