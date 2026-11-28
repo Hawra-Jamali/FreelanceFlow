@@ -1,0 +1,52 @@
+NEXT	11	5	7
+CLIENT	C102	Ali Raza	ali@mail.com
+CLIENT	C104	Hamza Iqbal	hamza@mail.com
+CLIENT	C101	Sara Khan	sara@mail.com
+CLIENT	C103	Zainab Noor	zainab@mail.com
+TASK	1	Edit promo video	C101	2026-12-04	false	
+TASK	2	Render product clip	C102	2026-12-01	false	
+TASK	3	Client feedback call	C101	2026-12-01	false	
+TASK	4	Final delivery	C103	2026-12-09	false	
+TASK	5	Colour grade reel	C104	2026-11-30	false	
+TASK	6	Write script	C102	2026-11-24	true	2026-11-26
+TASK	7	Upload assets	C103	2026-11-25	true	2026-11-27
+TASK	8	Storyboard review	C101	2026-11-26	true	2026-11-28
+TASK	9	Voiceover recording	C104	2026-11-27	true	2026-11-29
+TASK	10	Thumbnail design	C102	2026-11-28	true	2026-11-28
+MEETING	1	Weekly check-in	C104	2026-11-29T16:00	2026-11-29T17:00
+MEETING	2	Kickoff call	C101	2026-11-30T09:00	2026-11-30T10:00
+MEETING	3	Review session	C102	2026-11-30T11:00	2026-11-30T12:00
+MEETING	4	Delivery sync	C103	2026-12-01T14:00	2026-12-01T15:00
+PROJECT	4	Course intro video	C102	2026-11-26	Short intro for the online course.	WATERFALL	2026-11-08	1	0
+STAGE	4	Requirements	false	2026-11-08	2026-11-09	Agree the scope and requirements with the client	true
+STAGE	4	Design	false	2026-11-10	2026-11-12	Design the solution and get approval	true
+STAGE	4	Development	false	2026-11-13	2026-11-18	Build the deliverables	true
+STAGE	4	Testing	false	2026-11-19	2026-11-21	Test and fix issues	true
+STAGE	4	Delivery	true	2026-11-22	2026-11-26	Deliver the final result to the client	true
+PROJECT	3	Social media reels	C104	2026-12-15	Weekly short-form reels, built in sprints.	AGILE	2026-11-19	3	7
+STAGE	3	Product backlog	false	2026-11-19	2026-11-21	Write and prioritise the product backlog	true
+STAGE	3	Sprint 1: Plan and build	false	2026-11-22	2026-11-27	Launch reel	true
+STAGE	3	Sprint 1: Review and release	true	2026-11-28	2026-11-28	Launch reel	true
+STAGE	3	Sprint 2: Plan and build	false	2026-11-29	2026-12-04	Behind the scenes	true
+STAGE	3	Sprint 2: Review and release	true	2026-12-05	2026-12-05	Behind the scenes	false
+STAGE	3	Sprint 3: Plan and build	false	2026-12-06	2026-12-11	Client stories	false
+STAGE	3	Sprint 3: Review and release	true	2026-12-12	2026-12-12	Client stories	false
+PROJECT	1	Promo video campaign	C101	2026-12-20	Three-part promo series for the product launch.	INCREMENTAL	2026-11-21	3	9
+STAGE	1	Requirements and architecture	false	2026-11-21	2026-11-23	Agree the scope and architecture for all increments	true
+STAGE	1	Increment 1: Design	false	2026-11-24	2026-11-25	Teaser	true
+STAGE	1	Increment 1: Build	false	2026-11-26	2026-11-29	Teaser	true
+STAGE	1	Increment 1: Test and release	true	2026-11-30	2026-12-02	Teaser	true
+STAGE	1	Increment 2: Design	false	2026-12-03	2026-12-04	Main film	false
+STAGE	1	Increment 2: Build	false	2026-12-05	2026-12-08	Main film	false
+STAGE	1	Increment 2: Test and release	true	2026-12-09	2026-12-11	Main film	false
+STAGE	1	Increment 3: Design	false	2026-12-12	2026-12-13	Social cut	false
+STAGE	1	Increment 3: Build	false	2026-12-14	2026-12-17	Social cut	false
+STAGE	1	Increment 3: Test and release	true	2026-12-18	2026-12-20	Social cut	false
+PROJECT	2	Brand identity kit	C103	2026-12-24	Logo, palette and brand guidelines.	WATERFALL	2026-11-26	1	0
+STAGE	2	Requirements	false	2026-11-26	2026-11-29	Agree the scope and requirements with the client	true
+STAGE	2	Design	false	2026-11-30	2026-12-04	Design the solution and get approval	true
+STAGE	2	Development	false	2026-12-05	2026-12-14	Build the deliverables	false
+STAGE	2	Testing	false	2026-12-15	2026-12-19	Test and fix issues	false
+STAGE	2	Delivery	true	2026-12-20	2026-12-24	Deliver the final result to the client	false
+PROJECT	5	Podcast launch	C101	2026-12-29	Not planned yet. Open it and choose a planning model.			0	0
+PROJECT	6	AI Promotional Campaign	C103	2027-01-30	AI Promotional Campaign planning and execution.			0	0
